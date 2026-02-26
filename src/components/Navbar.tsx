@@ -5,12 +5,12 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-sm">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#000000]/90 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex items-center gap-2.5">
-            <div className="w-7 h-7 rounded-md bg-emerald-500 flex items-center justify-center">
+            <div className="w-7 h-7 rounded-md bg-yellow-500 flex items-center justify-center">
               <span className="text-white font-bold text-xs">C</span>
             </div>
             <span className="text-white font-medium text-base tracking-tight">
@@ -41,7 +41,7 @@ export default function Navbar() {
             </a>
             <a
               href="#pricing"
-              className="text-emerald-400 text-sm transition-colors hover:text-emerald-300"
+              className="bg-yellow-500 hover:bg-yellow-400 text-black text-sm font-semibold px-4 py-2 rounded-lg transition-colors"
             >
               get started →
             </a>
@@ -77,7 +77,7 @@ export default function Navbar() {
             ))}
             <a
               href="#pricing"
-              className="text-emerald-400 text-sm transition-colors"
+              className="bg-yellow-500 hover:bg-yellow-400 text-black text-sm font-semibold px-4 py-2 rounded-lg transition-colors text-center"
             >
               get started →
             </a>

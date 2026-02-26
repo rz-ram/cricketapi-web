@@ -63,7 +63,7 @@ export default function Pricing() {
               key={plan.name}
               className={`rounded-xl p-8 flex flex-col ${
                 plan.highlight
-                  ? "border border-emerald-500/30 bg-emerald-500/5"
+                  ? "border border-yellow-500/30 bg-yellow-500/5"
                   : "border border-[#1a1a1a]"
               }`}
             >
@@ -79,7 +79,7 @@ export default function Pricing() {
               <ul className="space-y-3 mb-8 flex-1">
                 {plan.features.map((feature) => (
                   <li key={feature} className="flex items-center gap-2.5 text-sm text-[#888]">
-                    <span className="text-emerald-400/60 text-xs">+</span>
+                    <span className="text-yellow-400/60 text-xs">+</span>
                     {feature}
                   </li>
                 ))}
@@ -89,7 +89,7 @@ export default function Pricing() {
                 href="#"
                 className={`text-center text-sm font-medium py-3 rounded-lg transition-colors ${
                   plan.highlight
-                    ? "border border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10"
+                    ? "bg-yellow-500 hover:bg-yellow-400 text-black shadow-lg shadow-yellow-500/20"
                     : "border border-[#333] text-white hover:border-[#555]"
                 }`}
               >
