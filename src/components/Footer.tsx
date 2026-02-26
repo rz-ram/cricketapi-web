@@ -1,30 +1,30 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-white/5 py-12 px-4">
-      <div className="max-w-7xl mx-auto">
+    <footer className="border-t border-[#1a1a1a] py-12 px-6">
+      <div className="max-w-5xl mx-auto">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <div className="flex items-center gap-2 mb-3">
-              <div className="w-7 h-7 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center">
-                <span className="text-white font-bold text-xs">C</span>
+            <div className="flex items-center gap-2.5 mb-4">
+              <div className="w-6 h-6 rounded-md bg-emerald-500 flex items-center justify-center">
+                <span className="text-white font-bold text-[10px]">C</span>
               </div>
-              <span className="text-white font-bold text-base">
-                Cricket<span className="text-emerald-400">API</span>
+              <span className="text-white font-medium text-sm">
+                CricketAPI
               </span>
             </div>
-            <p className="text-slate-500 text-sm leading-relaxed">
-              The most comprehensive cricket data API for developers.
+            <p className="text-[#555] text-sm leading-relaxed">
+              The complete cricket data API for developers.
             </p>
           </div>
 
           {/* Product */}
           <div>
-            <h4 className="text-white font-semibold text-sm mb-4">Product</h4>
+            <h4 className="text-[#888] text-sm mb-4">product</h4>
             <ul className="space-y-2.5">
-              {["Features", "Pricing", "Changelog", "Status"].map((item) => (
+              {["features", "pricing", "changelog", "status"].map((item) => (
                 <li key={item}>
-                  <a href="#" className="text-slate-400 hover:text-white text-sm transition-colors">
+                  <a href="#" className="text-[#555] hover:text-white text-sm transition-colors">
                     {item}
                   </a>
                 </li>
@@ -34,11 +34,11 @@ export default function Footer() {
 
           {/* Developers */}
           <div>
-            <h4 className="text-white font-semibold text-sm mb-4">Developers</h4>
+            <h4 className="text-[#888] text-sm mb-4">developers</h4>
             <ul className="space-y-2.5">
-              {["Documentation", "API Reference", "SDKs", "Postman Collection"].map((item) => (
+              {["documentation", "API reference", "SDKs", "postman collection"].map((item) => (
                 <li key={item}>
-                  <a href="#" className="text-slate-400 hover:text-white text-sm transition-colors">
+                  <a href="#" className="text-[#555] hover:text-white text-sm transition-colors">
                     {item}
                   </a>
                 </li>
@@ -48,11 +48,11 @@ export default function Footer() {
 
           {/* Company */}
           <div>
-            <h4 className="text-white font-semibold text-sm mb-4">Company</h4>
+            <h4 className="text-[#888] text-sm mb-4">company</h4>
             <ul className="space-y-2.5">
-              {["About", "Blog", "Privacy Policy", "Terms of Service"].map((item) => (
+              {["about", "blog", "privacy", "terms"].map((item) => (
                 <li key={item}>
-                  <a href="#" className="text-slate-400 hover:text-white text-sm transition-colors">
+                  <a href="#" className="text-[#555] hover:text-white text-sm transition-colors">
                     {item}
                   </a>
                 </li>
@@ -61,19 +61,19 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-slate-500 text-sm">
-            © 2025 CricketAPI. All rights reserved.
+        <div className="border-t border-[#1a1a1a] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[#444] text-sm">
+            © 2025 CricketAPI
           </p>
-          <div className="flex items-center gap-4">
-            <a href="#" className="text-slate-500 hover:text-white transition-colors text-sm">
-              Twitter
+          <div className="flex items-center gap-6">
+            <a href="#" className="text-[#444] hover:text-white transition-colors text-sm">
+              twitter
             </a>
-            <a href="#" className="text-slate-500 hover:text-white transition-colors text-sm">
-              GitHub
+            <a href="#" className="text-[#444] hover:text-white transition-colors text-sm">
+              github
             </a>
-            <a href="#" className="text-slate-500 hover:text-white transition-colors text-sm">
-              Discord
+            <a href="#" className="text-[#444] hover:text-white transition-colors text-sm">
+              discord
             </a>
           </div>
         </div>
