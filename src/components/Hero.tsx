@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="flex flex-col sm:flex-row items-start gap-5">
           <a
             href="#pricing"
-            className="border border-[#333] hover:border-[#555] text-white text-sm font-medium px-6 py-3 rounded-lg transition-colors"
+            className="bg-white hover:bg-[#e0e0e0] text-black text-sm font-medium px-6 py-3 rounded-lg transition-colors"
           >
             get free API key
           </a>
