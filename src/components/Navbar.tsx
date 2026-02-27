@@ -14,7 +14,7 @@ export default function Navbar() {
               <span className="text-white font-bold text-xs">C</span>
             </div>
             <span className="text-white font-medium text-base tracking-tight">
-              CricketAPI
+              Roanuz CricketAPI
             </span>
           </div>
 
