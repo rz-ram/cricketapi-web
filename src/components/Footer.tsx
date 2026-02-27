@@ -63,7 +63,7 @@ export default function Footer() {
 
         <div className="border-t border-[#1a1a1a] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[#444] text-sm">
-            © 2025 CricketAPI
+            © 2026 CricketAPI
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-[#444] hover:text-white transition-colors text-sm">

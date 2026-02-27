@@ -13,7 +13,7 @@ export default function CTA() {
           <div className="flex flex-col sm:flex-row items-start gap-5">
             <a
               href="#pricing"
-              className="bg-yellow-500 hover:bg-yellow-400 text-black text-sm font-semibold px-6 py-3 rounded-lg transition-colors shadow-lg shadow-yellow-500/20"
+              className="bg-orange-500 hover:bg-orange-400 text-black text-sm font-semibold px-6 py-3 rounded-lg transition-colors shadow-lg shadow-orange-500/20"
             >
               get free API key
             </a>
